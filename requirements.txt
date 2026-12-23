@@ -1,0 +1,16 @@
+groq
+google-genai
+anthropic
+streamlit
+python-dotenv
+numpy
+Pillow
+mss
+PyMuPDF
+python-docx
+python-pptx
+# Desktop-only (floating windows, system audio, hotkeys, PPT export) - Windows
+PyQt6; sys_platform == "win32"
+PyAudioWPatch; sys_platform == "win32"
+keyboard; sys_platform == "win32"
+comtypes; sys_platform == "win32"
